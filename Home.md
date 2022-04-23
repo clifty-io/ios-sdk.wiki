@@ -2,4 +2,4 @@
 
 Clifty offers easy to use access for NFT information.
 
-* Core SDK
+* [Core SDK](https://github.com/clifty-io/ios-sdk/wiki/Core)
