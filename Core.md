@@ -5,14 +5,28 @@
 * Xcode 13.x
 * Get Access Key from [https://app.clifty.io](https://app.clifty.io)
 
-## Using .xcframework directly
+## Integrate SDK
+### Using .xcframework directly
 
 1. Download the repo
 1. Add CliftyCore.xcframework to your app
 
-## Using SPM or Swift Package Manager
+### Using SPM or Swift Package Manager
 
 In your project dependencies, add CliftyCore using url: https://github.com/clifty-io/ios-sdk.git
+
+### Using Carthage
+
+* Install Carthage v0.38+.
+* Open project directory in terminal. Run the following command:
+```sh
+echo 'github "clifty-io/ios-sdk"' >> Cartfile
+```
+
+* Run the following command:
+```sh
+carthage update --use-xcframeworks --platform iOS
+```
 
 ## Integration guide
 
