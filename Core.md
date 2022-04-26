@@ -21,6 +21,8 @@ In your project dependencies, add CliftyCore using url: https://github.com/clift
 1. Include the following line inside the target and run "pod install"
 ```
 pod "CliftyCore", git: "https://github.com/clifty-io/ios-sdk.git"
+or
+pod "CliftyCore"
 ```
 
 ### Using Carthage
