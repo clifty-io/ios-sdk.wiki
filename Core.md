@@ -8,12 +8,12 @@
 ## Integrate SDK
 ### Using .xcframework directly
 
-1. Download the repo
+1. Download the repo from the Code tab then the green Code button and download the Zip file.
 1. Add CliftyCore.xcframework to your app
 
 ### Using SPM or Swift Package Manager
 
-In your project dependencies, add CliftyCore using url: https://github.com/clifty-io/ios-sdk.git
+In your project dependencies, add CliftyCore using URL: https://github.com/clifty-io/ios-sdk.git
 
 ### Using Cocoapods
 
