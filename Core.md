@@ -5,7 +5,7 @@
 * Xcode 13.x
 * Get Access Key from [https://app.clifty.io](https://app.clifty.io)
 
-## Integrate SDK (there are 4 options
+## Integrate SDK (4 Options)
 
 ### Option 1) Using .xcframework directly
 
