@@ -5,17 +5,18 @@
 * Xcode 13.x
 * Get Access Key from [https://app.clifty.io](https://app.clifty.io)
 
-## Integrate SDK
-### Using .xcframework directly
+## Integrate SDK (there are 4 options
+
+### Option 1) Using .xcframework directly
 
 1. Download the repo: From the Code tab then the green Code button and download the Zip file.
 1. Add CliftyCore.xcframework to your app
 
-### Using SPM or Swift Package Manager
+### Option 2) Using SPM or Swift Package Manager
 
 In your project dependencies, add CliftyCore using URL: https://github.com/clifty-io/ios-sdk.git
 
-### Using Cocoapods
+### Option 3) Using Cocoapods
 
 1. Add Podfile if you don't have one following the guide
 1. Include the following line inside the target and run "pod install"
@@ -25,7 +26,7 @@ or
 pod "CliftyCore"
 ```
 
-### Using Carthage
+### Option 4) Using Carthage
 
 * Install Carthage v0.38+.
 * Open project directory in terminal. Run the following command:
